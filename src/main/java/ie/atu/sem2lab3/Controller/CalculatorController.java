@@ -12,7 +12,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class CalculatorController {
     private final CalculatorService CalculatorService;
 
-
     public CalculatorController(CalculatorService calculatorService) {
         this.CalculatorService = calculatorService;
     }
